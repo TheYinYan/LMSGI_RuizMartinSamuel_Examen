@@ -1,0 +1,217 @@
+/* Estilos comunes entre paginas */
+
+body {
+    margin: 0;
+    height: 100%;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    padding: 0rem 2rem 2rem 2rem;
+}
+
+header {
+    background-color: #e94c2c;
+    color: white;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+nav {
+    background-color: #ff7f50;
+    padding: 0 1rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    margin: 1.5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgba(27, 30, 109, 255);
+}
+
+footer {
+    background-color: #e94c2c;
+    color: white;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.redes {
+    margin-top: 10px;
+}
+
+.redes a {
+    margin: 0 5px;
+}
+
+.redes img {
+    width: 32px;
+    height: 32px;
+}
+
+/* Pagina pricipal */
+.img-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.img-logo img {
+    max-width: 100px;
+}
+
+.contenedor-tienda {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 20px;
+}
+
+.producto {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.descrip {
+    color: #333;
+    font-family: 'Arial', sans-serif;
+}
+
+.producto .precio {
+    color: #e94c2c;
+}
+
+.precio-ant {
+    color: gray;
+    text-decoration: line-through
+}
+
+.precio,
+.precio-ant {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.producto img {
+    width: 60%;
+}
+
+/* Quienes somos */
+
+.quienes-somos {
+    text-align: center;
+    padding: 10px;
+}
+
+.mapa-video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+iframe {
+    margin-left: 20px;
+    width: 600px;
+    height: 450px;
+}
+
+.video {
+    width: 600px;
+    height: 450px;
+}
+
+.video video {
+    width: 100%;
+}
+
+/* Pagina Copinsa */
+
+.copinsa {
+    text-align: center;
+    padding: 10px;
+}
+
+.img-audio {
+    padding: 10px;
+}
+
+.img-audio img {
+    width: 450px;
+}
+
+/* Pagina formulario */
+
+.formulario {
+    display: flex;
+    padding: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0);
+    max-width: 600px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+form h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #e94c2c;
+}
+
+.grow-from input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+
+.grow-from {
+    margin: 15px;
+}
+
+.info {
+    color: gray;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.boton button {
+    background-color: #e94c2c;
+    border-radius: 5px;
+}
+
+.boton button:hover{
+    background-color: #ff7f50;
+}
